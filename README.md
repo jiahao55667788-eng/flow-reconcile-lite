@@ -1,4 +1,4 @@
-# 流水对一对 · Flow Reconcile Lite
+# 银行交易自动化碰撞分析 · Flow Reconcile Lite
 
 离线 CSV 对账小工具。下载 `index.html` 后用浏览器打开，点击「运行内置合成示例」，或选两份自己的 CSV 后点击「比对文件」。不用安装、不上传数据、不使用账户登录，也不修改原文件。
 
